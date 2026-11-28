@@ -19,9 +19,9 @@ Black Friday is November 27, 2026 and Cyber Monday is November 30. Each offer ha
 
 ## Categories
 
-**1063 deals** in 22 categories. 💸 marks 50% off or more, 💰 less than 50%.
+**1064 deals** in 22 categories. 💸 marks 50% off or more, 💰 less than 50%.
 
-🛠&nbsp;[Development Software](#development-software)&nbsp;`112` · 🤖&nbsp;[AI Tools](#ai-tools)&nbsp;`90` · 🌈&nbsp;[Marketing Software](#marketing-software)&nbsp;`40` · 🎩&nbsp;[Security Software](#security-software)&nbsp;`33` · 🎛&nbsp;[Utility Software](#utility-software)&nbsp;`211` · 📌&nbsp;[Productivity Software](#productivity-software)&nbsp;`185` · 🎥&nbsp;[Video Software](#video-software)&nbsp;`65` · 🎨&nbsp;[Graphic Software](#graphic-software)&nbsp;`61` · 🏝️&nbsp;[Lifestyle](#lifestyle)&nbsp;`39` · 🗣️&nbsp;[Social](#social)&nbsp;`10` · 🎓&nbsp;[Reference & Education](#reference--education)&nbsp;`21` · 📖&nbsp;[Books](#books)&nbsp;`4` · 👩‍🎓&nbsp;[Courses and Videos](#courses-and-videos)&nbsp;`19` · 📈&nbsp;[Business Software](#business-software)&nbsp;`28` · 🏃🏻‍♀️&nbsp;[Health & Fitness Software](#health--fitness-software)&nbsp;`46` · 🎁&nbsp;[Bundles](#bundles)&nbsp;`9` · 🎶&nbsp;[Creative Content](#creative-content)&nbsp;`11` · 🤑&nbsp;[Finance](#finance)&nbsp;`24` · 🗺️&nbsp;[Navigation](#navigation)&nbsp;`5` · 🔎&nbsp;[SEO](#seo)&nbsp;`25` · 🏡&nbsp;[Home Automation](#home-automation)&nbsp;`3` · 🕹&nbsp;[Games](#games)&nbsp;`22`
+🛠&nbsp;[Development Software](#development-software)&nbsp;`113` · 🤖&nbsp;[AI Tools](#ai-tools)&nbsp;`90` · 🌈&nbsp;[Marketing Software](#marketing-software)&nbsp;`40` · 🎩&nbsp;[Security Software](#security-software)&nbsp;`33` · 🎛&nbsp;[Utility Software](#utility-software)&nbsp;`211` · 📌&nbsp;[Productivity Software](#productivity-software)&nbsp;`185` · 🎥&nbsp;[Video Software](#video-software)&nbsp;`65` · 🎨&nbsp;[Graphic Software](#graphic-software)&nbsp;`61` · 🏝️&nbsp;[Lifestyle](#lifestyle)&nbsp;`39` · 🗣️&nbsp;[Social](#social)&nbsp;`10` · 🎓&nbsp;[Reference & Education](#reference--education)&nbsp;`21` · 📖&nbsp;[Books](#books)&nbsp;`4` · 👩‍🎓&nbsp;[Courses and Videos](#courses-and-videos)&nbsp;`19` · 📈&nbsp;[Business Software](#business-software)&nbsp;`28` · 🏃🏻‍♀️&nbsp;[Health & Fitness Software](#health--fitness-software)&nbsp;`46` · 🎁&nbsp;[Bundles](#bundles)&nbsp;`9` · 🎶&nbsp;[Creative Content](#creative-content)&nbsp;`11` · 🤑&nbsp;[Finance](#finance)&nbsp;`24` · 🗺️&nbsp;[Navigation](#navigation)&nbsp;`5` · 🔎&nbsp;[SEO](#seo)&nbsp;`25` · 🏡&nbsp;[Home Automation](#home-automation)&nbsp;`3` · 🕹&nbsp;[Games](#games)&nbsp;`22`
 
 <a id="development-software"></a>
 
@@ -141,6 +141,7 @@ Black Friday is November 27, 2026 and Cyber Monday is November 30. Each offer ha
 | 💸 | **[QuietCraft UI Pro](https://jumpertheme.gumroad.com/l/quietcraft-ui-pro/FIRST50)**<br>React 19 and Tailwind CSS v4 component kit with 4px tokens, dark/light themes, Figma tokens and Playwright visual QA checks. | <b>60% off first 10 ($2.00) or 40% off ($3.00)</b><br>regular $5.00; FIRST10 gives 60% off ($2.00, first 10 buyers) and FIRST50 gives 40% off ($3.00) on one-time license · Nov&nbsp;27&nbsp;–&nbsp;Dec&nbsp;1 |
 | 💸 | **[Staxa](https://staxa.dev/#pricing)**<br>Hosting for SaaS with an isolated stack per customer: each tenant gets its own app, database, subdomain and SSL in a separate Kubernetes namespace, provisioned from a dashboard or one API call. Free plan with 2 tenants. | <b>50% off the first 3 months of Starter ($49 → $24.50/mo) or Growth ($199 → $99.50/mo)</b><br>`STAXABF50` · Monthly billing only, new subscriptions, first 100 customers. Enter the code at checkout. Regular price from month 4. Ends 11:59 PM ET. · Nov&nbsp;27&nbsp;–&nbsp;Nov&nbsp;30 |
 |  | **[Beam](https://www.beam.cloud/pricing)**<br>Serverless GPUs, sandboxes and VMs for AI apps and agents, billed by usage. | <b>2x credits, up to $100 free</b><br>every credit purchase is matched 1:1, up to $100 in free credits; auto-applied, no code; new and existing accounts; ends 11:59 PM ET · Nov&nbsp;27&nbsp;–&nbsp;Nov&nbsp;30 |
+| 💸 | **[MatchDNS](https://www.matchdns.com/promo/2026-blackfriday)**<br>Smart authoritative DNS platform with GeoIP & ISP routing, one-click DNSSEC, auto-renewed managed wildcard SSL, Attack Shield, 24/7 uptime and DNS hijack alerts, and OpenAPI. | <b>50% off recurring on Pro (~~$19.90~~ $9.95/yr) and Enterprise (~~$89.90~~ $44.95/yr)</b><br>`BF2026` · Recurring 50% discount on annual renewals while active; pre-filled at checkout on the promo page. Ends Dec 1, 2026 at 08:00 UTC. · Nov&nbsp;27&nbsp;–&nbsp;Dec&nbsp;1 |
 
 <p align="right"><a href="#categories">↑ Categories</a></p>
 
@@ -1284,7 +1285,7 @@ Black Friday is November 27, 2026 and Cyber Monday is November 30. Each offer ha
 
 <p align="right"><a href="#categories">↑ Categories</a></p>
 
-<!-- DEALS:END checksum:f61bc5b72e81 -->
+<!-- DEALS:END checksum:6db31c262b8f -->
 
 ## Add your deal
 
