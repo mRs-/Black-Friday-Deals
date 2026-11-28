@@ -19,9 +19,9 @@ Black Friday is November 27, 2026 and Cyber Monday is November 30. Each offer ha
 
 ## Categories
 
-**1067 deals** in 22 categories. 💸 marks 50% off or more, 💰 less than 50%.
+**1068 deals** in 22 categories. 💸 marks 50% off or more, 💰 less than 50%.
 
-🛠&nbsp;[Development Software](#development-software)&nbsp;`113` · 🤖&nbsp;[AI Tools](#ai-tools)&nbsp;`90` · 🌈&nbsp;[Marketing Software](#marketing-software)&nbsp;`40` · 🎩&nbsp;[Security Software](#security-software)&nbsp;`33` · 🎛&nbsp;[Utility Software](#utility-software)&nbsp;`212` · 📌&nbsp;[Productivity Software](#productivity-software)&nbsp;`186` · 🎥&nbsp;[Video Software](#video-software)&nbsp;`66` · 🎨&nbsp;[Graphic Software](#graphic-software)&nbsp;`61` · 🏝️&nbsp;[Lifestyle](#lifestyle)&nbsp;`39` · 🗣️&nbsp;[Social](#social)&nbsp;`10` · 🎓&nbsp;[Reference & Education](#reference--education)&nbsp;`21` · 📖&nbsp;[Books](#books)&nbsp;`4` · 👩‍🎓&nbsp;[Courses and Videos](#courses-and-videos)&nbsp;`19` · 📈&nbsp;[Business Software](#business-software)&nbsp;`28` · 🏃🏻‍♀️&nbsp;[Health & Fitness Software](#health--fitness-software)&nbsp;`46` · 🎁&nbsp;[Bundles](#bundles)&nbsp;`9` · 🎶&nbsp;[Creative Content](#creative-content)&nbsp;`11` · 🤑&nbsp;[Finance](#finance)&nbsp;`24` · 🗺️&nbsp;[Navigation](#navigation)&nbsp;`5` · 🔎&nbsp;[SEO](#seo)&nbsp;`25` · 🏡&nbsp;[Home Automation](#home-automation)&nbsp;`3` · 🕹&nbsp;[Games](#games)&nbsp;`22`
+🛠&nbsp;[Development Software](#development-software)&nbsp;`113` · 🤖&nbsp;[AI Tools](#ai-tools)&nbsp;`91` · 🌈&nbsp;[Marketing Software](#marketing-software)&nbsp;`40` · 🎩&nbsp;[Security Software](#security-software)&nbsp;`33` · 🎛&nbsp;[Utility Software](#utility-software)&nbsp;`212` · 📌&nbsp;[Productivity Software](#productivity-software)&nbsp;`186` · 🎥&nbsp;[Video Software](#video-software)&nbsp;`66` · 🎨&nbsp;[Graphic Software](#graphic-software)&nbsp;`61` · 🏝️&nbsp;[Lifestyle](#lifestyle)&nbsp;`39` · 🗣️&nbsp;[Social](#social)&nbsp;`10` · 🎓&nbsp;[Reference & Education](#reference--education)&nbsp;`21` · 📖&nbsp;[Books](#books)&nbsp;`4` · 👩‍🎓&nbsp;[Courses and Videos](#courses-and-videos)&nbsp;`19` · 📈&nbsp;[Business Software](#business-software)&nbsp;`28` · 🏃🏻‍♀️&nbsp;[Health & Fitness Software](#health--fitness-software)&nbsp;`46` · 🎁&nbsp;[Bundles](#bundles)&nbsp;`9` · 🎶&nbsp;[Creative Content](#creative-content)&nbsp;`11` · 🤑&nbsp;[Finance](#finance)&nbsp;`24` · 🗺️&nbsp;[Navigation](#navigation)&nbsp;`5` · 🔎&nbsp;[SEO](#seo)&nbsp;`25` · 🏡&nbsp;[Home Automation](#home-automation)&nbsp;`3` · 🕹&nbsp;[Games](#games)&nbsp;`22`
 
 <a id="development-software"></a>
 
@@ -241,6 +241,7 @@ Black Friday is November 27, 2026 and Cyber Monday is November 30. Each offer ha
 |  | **[Eagerness](https://eagerness.ai/?ref=mariuslandwehr)**<br>A private AI for conversations and writing that runs entirely on your Mac: talk or type, make your own bots, write long. Works offline, no account. | <b>Launch price $69 once (then $99)</b><br>One-time purchase, no code needed. 7-day free trial first. Apple silicon, macOS 14+. · Nov&nbsp;27&nbsp;–&nbsp;Dec&nbsp;2 |
 | 💸 | **[Atris](https://atris.ai/black-friday?utm_source=mrsbf&utm_campaign=bf2026)**<br>First AI team built for human improvement: monthly credits, your own team members, an agent computer and 60+ studio apps reachable from Mac desktop, text, CLI, MCP or ChatGPT. | <b>25% to 75% off Pro Month 1 ($20 -> $5 to $15) — Black Friday & Cyber Monday Orb negotiation</b><br>First month of Atris Pro ($20/mo regular); negotiate your rate in 5 turns with at least 25% off ($15) guaranteed; cancel anytime. No code needed. · Nov&nbsp;27&nbsp;–&nbsp;Dec&nbsp;1 |
 | 💸 | **[Ghost](https://ghostformac.com/black-friday?ref=bf-landwehr)**<br>Your Mac will never be the same: say one sentence and Ghost takes over your Mac to do the whole task across your apps, and writes as you. It learns you from your own texts and mail. | <b>60% off the license: ~~$249~~ $99 once</b><br>No code needed. Plus an AI plan from $19/mo per Mac. Download it and take the tour before you pay. · Nov&nbsp;27&nbsp;–&nbsp;Dec&nbsp;1 |
+| 💰 | **[VoiceLeap](https://voiceleap.ai)**<br>Mac app for near real-time voice-to-voice translation. Hear a call, video or show spoken back in your language a moment later, with live subtitles if you want them. | <b>25% off Standard annual ($29 to $21.75/year) and Standard Lifetime ($49 to $36.75 once)</b><br>`HOLIDAY_26` · Both plans. 7-day free trial, no card. Apple Silicon, macOS 26.2+. Enter the code at checkout. · Nov&nbsp;28&nbsp;–&nbsp;Jan&nbsp;3,&nbsp;2027 |
 
 <p align="right"><a href="#categories">↑ Categories</a></p>
 
@@ -1288,7 +1289,7 @@ Black Friday is November 27, 2026 and Cyber Monday is November 30. Each offer ha
 
 <p align="right"><a href="#categories">↑ Categories</a></p>
 
-<!-- DEALS:END checksum:23ab89d2e0d6 -->
+<!-- DEALS:END checksum:59d26511172b -->
 
 ## Add your deal
 
