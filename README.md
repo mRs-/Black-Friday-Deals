@@ -19,9 +19,9 @@ Black Friday is November 27, 2026 and Cyber Monday is November 30. Each offer ha
 
 ## Categories
 
-**1062 deals** in 22 categories. 💸 marks 50% off or more, 💰 less than 50%.
+**1063 deals** in 22 categories. 💸 marks 50% off or more, 💰 less than 50%.
 
-🛠&nbsp;[Development Software](#development-software)&nbsp;`112` · 🤖&nbsp;[AI Tools](#ai-tools)&nbsp;`90` · 🌈&nbsp;[Marketing Software](#marketing-software)&nbsp;`40` · 🎩&nbsp;[Security Software](#security-software)&nbsp;`33` · 🎛&nbsp;[Utility Software](#utility-software)&nbsp;`210` · 📌&nbsp;[Productivity Software](#productivity-software)&nbsp;`185` · 🎥&nbsp;[Video Software](#video-software)&nbsp;`65` · 🎨&nbsp;[Graphic Software](#graphic-software)&nbsp;`61` · 🏝️&nbsp;[Lifestyle](#lifestyle)&nbsp;`39` · 🗣️&nbsp;[Social](#social)&nbsp;`10` · 🎓&nbsp;[Reference & Education](#reference--education)&nbsp;`21` · 📖&nbsp;[Books](#books)&nbsp;`4` · 👩‍🎓&nbsp;[Courses and Videos](#courses-and-videos)&nbsp;`19` · 📈&nbsp;[Business Software](#business-software)&nbsp;`28` · 🏃🏻‍♀️&nbsp;[Health & Fitness Software](#health--fitness-software)&nbsp;`46` · 🎁&nbsp;[Bundles](#bundles)&nbsp;`9` · 🎶&nbsp;[Creative Content](#creative-content)&nbsp;`11` · 🤑&nbsp;[Finance](#finance)&nbsp;`24` · 🗺️&nbsp;[Navigation](#navigation)&nbsp;`5` · 🔎&nbsp;[SEO](#seo)&nbsp;`25` · 🏡&nbsp;[Home Automation](#home-automation)&nbsp;`3` · 🕹&nbsp;[Games](#games)&nbsp;`22`
+🛠&nbsp;[Development Software](#development-software)&nbsp;`112` · 🤖&nbsp;[AI Tools](#ai-tools)&nbsp;`90` · 🌈&nbsp;[Marketing Software](#marketing-software)&nbsp;`40` · 🎩&nbsp;[Security Software](#security-software)&nbsp;`33` · 🎛&nbsp;[Utility Software](#utility-software)&nbsp;`211` · 📌&nbsp;[Productivity Software](#productivity-software)&nbsp;`185` · 🎥&nbsp;[Video Software](#video-software)&nbsp;`65` · 🎨&nbsp;[Graphic Software](#graphic-software)&nbsp;`61` · 🏝️&nbsp;[Lifestyle](#lifestyle)&nbsp;`39` · 🗣️&nbsp;[Social](#social)&nbsp;`10` · 🎓&nbsp;[Reference & Education](#reference--education)&nbsp;`21` · 📖&nbsp;[Books](#books)&nbsp;`4` · 👩‍🎓&nbsp;[Courses and Videos](#courses-and-videos)&nbsp;`19` · 📈&nbsp;[Business Software](#business-software)&nbsp;`28` · 🏃🏻‍♀️&nbsp;[Health & Fitness Software](#health--fitness-software)&nbsp;`46` · 🎁&nbsp;[Bundles](#bundles)&nbsp;`9` · 🎶&nbsp;[Creative Content](#creative-content)&nbsp;`11` · 🤑&nbsp;[Finance](#finance)&nbsp;`24` · 🗺️&nbsp;[Navigation](#navigation)&nbsp;`5` · 🔎&nbsp;[SEO](#seo)&nbsp;`25` · 🏡&nbsp;[Home Automation](#home-automation)&nbsp;`3` · 🕹&nbsp;[Games](#games)&nbsp;`22`
 
 <a id="development-software"></a>
 
@@ -550,6 +550,7 @@ Black Friday is November 27, 2026 and Cyber Monday is November 30. Each offer ha
 | 💸 | **[Virtual Wall](https://apps.apple.com/app/id1091429244)**<br>Keeps the pointer on the screen you are using and lets it cross to the other monitor only when you want. For Mac. | <b>50% off on the Mac App Store ($0.99 → $0.49)</b><br>One-time purchase, applied automatically, no code needed. US price shown. · Nov&nbsp;27&nbsp;–&nbsp;Dec&nbsp;1 |
 |  | **[Iriora: AI Photo Cleaner](https://apps.apple.com/us/app/iriora-ai-photo-cleaner/id6797684994)**<br>Find similar photos, review large videos and free up space on iPhone and iPad, with on-device analysis. | <b>Paid app currently free to download (US App Store)</b><br>Automatically applied on the US App Store; no code required. |
 | 💰 | **[Spacewise](https://spacewisemac.in/)**<br>SpaceWise, a storage cleaner for macOS and windows built specifically for developers. It helps find and safely clean up things like Docker build caches, old node_modules, Xcode data, and AI model files that quietly eat up disk space. | <b>25% OFF on Lifetime Pro</b><br>`BLACKFRI25` · Nov&nbsp;25&nbsp;–&nbsp;Jan&nbsp;7,&nbsp;2027 |
+| 💰 | **[TurtleBar](https://www.turtlebar.app/?ref=p-tb-bf-mrs)**<br>Mac menu bar app that shows the battery time you have left (3h 42m, not 54%), tells you if your MacBook will last until a time you set, and turns on Low Power Mode by itself before you run out. | <b>40% off, one-time purchase: $4.99 → $2.99</b><br>Applied automatically at checkout, no code. Ends Sunday 6 December at 23:59 Paris time. 14-day refund. · Nov&nbsp;27&nbsp;–&nbsp;Dec&nbsp;6 |
 
 <p align="right"><a href="#categories">↑ Categories</a></p>
 
@@ -1283,7 +1284,7 @@ Black Friday is November 27, 2026 and Cyber Monday is November 30. Each offer ha
 
 <p align="right"><a href="#categories">↑ Categories</a></p>
 
-<!-- DEALS:END checksum:b75bdfb85864 -->
+<!-- DEALS:END checksum:f61bc5b72e81 -->
 
 ## Add your deal
 
