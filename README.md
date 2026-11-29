@@ -19,9 +19,9 @@ Black Friday is November 27, 2026 and Cyber Monday is November 30. Each offer ha
 
 ## Categories
 
-**1068 deals** in 22 categories. 💸 marks 50% off or more, 💰 less than 50%.
+**1071 deals** in 22 categories. 💸 marks 50% off or more, 💰 less than 50%.
 
-🛠&nbsp;[Development Software](#development-software)&nbsp;`113` · 🤖&nbsp;[AI Tools](#ai-tools)&nbsp;`91` · 🌈&nbsp;[Marketing Software](#marketing-software)&nbsp;`40` · 🎩&nbsp;[Security Software](#security-software)&nbsp;`33` · 🎛&nbsp;[Utility Software](#utility-software)&nbsp;`212` · 📌&nbsp;[Productivity Software](#productivity-software)&nbsp;`186` · 🎥&nbsp;[Video Software](#video-software)&nbsp;`66` · 🎨&nbsp;[Graphic Software](#graphic-software)&nbsp;`61` · 🏝️&nbsp;[Lifestyle](#lifestyle)&nbsp;`39` · 🗣️&nbsp;[Social](#social)&nbsp;`10` · 🎓&nbsp;[Reference & Education](#reference--education)&nbsp;`21` · 📖&nbsp;[Books](#books)&nbsp;`4` · 👩‍🎓&nbsp;[Courses and Videos](#courses-and-videos)&nbsp;`19` · 📈&nbsp;[Business Software](#business-software)&nbsp;`28` · 🏃🏻‍♀️&nbsp;[Health & Fitness Software](#health--fitness-software)&nbsp;`46` · 🎁&nbsp;[Bundles](#bundles)&nbsp;`9` · 🎶&nbsp;[Creative Content](#creative-content)&nbsp;`11` · 🤑&nbsp;[Finance](#finance)&nbsp;`24` · 🗺️&nbsp;[Navigation](#navigation)&nbsp;`5` · 🔎&nbsp;[SEO](#seo)&nbsp;`25` · 🏡&nbsp;[Home Automation](#home-automation)&nbsp;`3` · 🕹&nbsp;[Games](#games)&nbsp;`22`
+🛠&nbsp;[Development Software](#development-software)&nbsp;`113` · 🤖&nbsp;[AI Tools](#ai-tools)&nbsp;`91` · 🌈&nbsp;[Marketing Software](#marketing-software)&nbsp;`41` · 🎩&nbsp;[Security Software](#security-software)&nbsp;`34` · 🎛&nbsp;[Utility Software](#utility-software)&nbsp;`212` · 📌&nbsp;[Productivity Software](#productivity-software)&nbsp;`186` · 🎥&nbsp;[Video Software](#video-software)&nbsp;`66` · 🎨&nbsp;[Graphic Software](#graphic-software)&nbsp;`61` · 🏝️&nbsp;[Lifestyle](#lifestyle)&nbsp;`40` · 🗣️&nbsp;[Social](#social)&nbsp;`10` · 🎓&nbsp;[Reference & Education](#reference--education)&nbsp;`21` · 📖&nbsp;[Books](#books)&nbsp;`4` · 👩‍🎓&nbsp;[Courses and Videos](#courses-and-videos)&nbsp;`19` · 📈&nbsp;[Business Software](#business-software)&nbsp;`28` · 🏃🏻‍♀️&nbsp;[Health & Fitness Software](#health--fitness-software)&nbsp;`46` · 🎁&nbsp;[Bundles](#bundles)&nbsp;`9` · 🎶&nbsp;[Creative Content](#creative-content)&nbsp;`11` · 🤑&nbsp;[Finance](#finance)&nbsp;`24` · 🗺️&nbsp;[Navigation](#navigation)&nbsp;`5` · 🔎&nbsp;[SEO](#seo)&nbsp;`25` · 🏡&nbsp;[Home Automation](#home-automation)&nbsp;`3` · 🕹&nbsp;[Games](#games)&nbsp;`22`
 
 <a id="development-software"></a>
 
@@ -291,6 +291,7 @@ Black Friday is November 27, 2026 and Cyber Monday is November 30. Each offer ha
 | 💸 | **[SaaS Toolkit](https://saastoolkit.ai/black-friday?utm_source=mariuslandwehr&utm_medium=deal-directory&utm_campaign=bf2026)**<br>One place to take people from their first visit to paying customer: AI chat that answers and sells, nurture emails, and instant alerts to the right person on your team. | <b>83% off your first year: Growth $59 (normally $348) or Business $99 (normally $588)</b><br>`BF2026` · New paying customers, first 100 buyers, one per customer. Applied automatically on the deal page. Renews at $29/mo (Growth) or $49/mo (Business). 30-day money-back. · Nov&nbsp;20&nbsp;–&nbsp;Dec&nbsp;1 |
 | 💸 | **[Atelier Social](https://ateliersocial.io/black-friday)**<br>AI-first social media studio for multi-brand and agency teams. Write once, AI rewrites per platform, with tag-based routing across 7 platforms and an MCP server. | <b>83% off the first year (Starter $158/yr from $948, Agency $458/yr from $2,748, Scale $898/yr from $5,388)</b><br>Applied automatically; no coupon code. Includes a 30-day free trial. Valid until 31 Dec 2026. · until&nbsp;Dec&nbsp;31 |
 | 💸 | **[BlueChimp](https://www.blue-chimp.com/pricing?utm_source=mrsbf&utm_campaign=bf2026)**<br>Warm B2B lead finder: matches buyer intent signals with your LinkedIn network to find the warmest path into high-intent accounts. Includes an MCP server for ChatGPT and Claude. | <b>50% off Growth and Dealflow plans (Growth $699 → $349.50/mo, Dealflow $1,200 → $600/mo)</b><br>`BFIntent` · Growth and Dealflow only. 6 months on a monthly plan or 1 year on an annual plan. Enter the code at checkout. · Nov&nbsp;27&nbsp;–&nbsp;Nov&nbsp;29 |
+| 💰 | **[refer.is](https://refer.is/pricing?utm_source=github&utm_medium=deal-list&utm_campaign=bfcm-2026&utm_content=mrs)**<br>Link shortener with QR codes and click analytics. | <b>30% off all plans</b><br>`BF2026` · code entered at checkout · Nov&nbsp;27&nbsp;–&nbsp;Dec&nbsp;1 |
 
 <p align="right"><a href="#categories">↑ Categories</a></p>
 
@@ -333,6 +334,7 @@ Black Friday is November 27, 2026 and Cyber Monday is November 30. Each offer ha
 | 💰 | **[HOL Guard](https://hol.org/guard)**<br>HOL Guard stops risky AI agent actions before they run, like deleting a production database, installing a malicious package, or uploading private keys and cloud credentials. Free to start. | <b>30% off with code PROTECT-YOUR-AGENT</b><br>`PROTECT-YOUR-AGENT` |
 | 💸 | **[POTASMS: Private SMS Filter](https://apps.apple.com/us/app/id6812990744)**<br>Private SMS spam filter for iPhone. Your own keyword and sender rules plus a model that learns on your device; it cannot read your inbox. | <b>50% off: $1.99 → $0.99</b><br>One-time purchase, no subscription; applied automatically in the App Store; local prices vary. · until&nbsp;Dec&nbsp;1 |
 | 💸 | **[PureVPN](https://identity.purevpn.com/bfcm?utm_source=github&utm_medium=referral&utm_campaign=bfcm2026_creatoros&utm_content=creatoros)**<br>Exclusive 1-year Black Friday deal not available on PureVPN’s main website. VPN for desktop and mobile, with tracker blocker, password manager, data-removal and dark-web monitoring. | <b>92% off the 1-year plan, $19.95 (about $1.66/mo)</b><br>No code needed; 31-day money-back; renews at the standard rate; USD · Nov&nbsp;27&nbsp;–&nbsp;Dec&nbsp;1 |
+|  | **[AdverseMonitor](https://adversemonitor.com/black-friday)**<br>Alerts security teams when ransomware leak sites or Telegram posts name a monitored domain. | <b>40–60% off the first year of annual plans</b><br>New subscribers only. Applied automatically. Renews at standard annual pricing. · until&nbsp;Jan&nbsp;1,&nbsp;2027 |
 
 <p align="right"><a href="#categories">↑ Categories</a></p>
 
@@ -942,6 +944,7 @@ Black Friday is November 27, 2026 and Cyber Monday is November 30. Each offer ha
 | 💰 | **[PageCub](https://pagecub.com/pricing)**<br>Personalized illustrated children's storybook written around your child: 10 chapters, 20 custom illustrations, a 49-page PDF delivered by email in about an hour. | <b>25% off the digital storybook ($19.99 → about $14.99). One payment per book, no subscription.</b><br>applied automatically at checkout, no code needed · Nov&nbsp;27&nbsp;–&nbsp;Dec&nbsp;25 |
 | 💸 | **[BabyAnalytic: Baby Tracker](https://apps.apple.com/app/id6824100558?pt=129529936&ct=github-mrs-bf&mt=8)**<br>Baby tracker for iPhone and Apple Watch: feeds, sleep and diapers, with charts and partner sharing. | <b>Pro Lifetime $49.99 → $24.99</b><br>Free download; Pro Lifetime is a one-time in-app purchase, price applied automatically in the App Store. · Nov&nbsp;27&nbsp;–&nbsp;Dec&nbsp;1 |
 | 💸 | **[Domenu: Recipe Saver & Planner](https://domenu.kalifi.ai/recipe-app-no-subscription/?r=gh-mrs-bf)**<br>Recipe keeper, meal planner and aisle-sorted grocery list for iPhone, iPad and Apple Watch. Save recipes from social captions, websites or photos on-device. Imports Paprika, Mela, Crouton and Recipe Keeper libraries. | <b>96% off Lifetime IAP ($24.99 → $0.99)</b><br>Free download (first 25 recipes free, no account). Lifetime in-app purchase is $0.99 through Nov 30 (normally $24.99), automatic in-app discount, supports Family Sharing. · Nov&nbsp;24&nbsp;–&nbsp;Nov&nbsp;30 |
+|  | **[GrowSpot: Plant Care & Light](https://growspotapp.com/lifetime/?from=lifetime-mrs)**<br>Plant care app for iPhone and Android: set your phone down where a plant will live and it tells you whether that plant can thrive in that spot. | <b>Lifetime Plus free with a code until Dec 21, while codes last</b><br>All Plus features for as long as GrowSpot runs, no subscription, one per account; iPhone (iOS 16.3+) and Android. The code, the steps and Apple's terms for the iPhone code are on the linked page. · Nov&nbsp;27&nbsp;–&nbsp;Dec&nbsp;21 |
 
 <p align="right"><a href="#categories">↑ Categories</a></p>
 
@@ -1289,7 +1292,7 @@ Black Friday is November 27, 2026 and Cyber Monday is November 30. Each offer ha
 
 <p align="right"><a href="#categories">↑ Categories</a></p>
 
-<!-- DEALS:END checksum:59d26511172b -->
+<!-- DEALS:END checksum:b1c154fb25f2 -->
 
 ## Add your deal
 
