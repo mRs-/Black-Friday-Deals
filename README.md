@@ -19,9 +19,9 @@ Black Friday is November 27, 2026 and Cyber Monday is November 30. Each offer ha
 
 ## Categories
 
-**1086 deals** in 22 categories. 💸 marks 50% off or more, 💰 less than 50%.
+**1089 deals** in 22 categories. 💸 marks 50% off or more, 💰 less than 50%.
 
-🛠&nbsp;[Development Software](#development-software)&nbsp;`115` · 🤖&nbsp;[AI Tools](#ai-tools)&nbsp;`91` · 🌈&nbsp;[Marketing Software](#marketing-software)&nbsp;`41` · 🎩&nbsp;[Security Software](#security-software)&nbsp;`35` · 🎛&nbsp;[Utility Software](#utility-software)&nbsp;`220` · 📌&nbsp;[Productivity Software](#productivity-software)&nbsp;`188` · 🎥&nbsp;[Video Software](#video-software)&nbsp;`66` · 🎨&nbsp;[Graphic Software](#graphic-software)&nbsp;`61` · 🏝️&nbsp;[Lifestyle](#lifestyle)&nbsp;`41` · 🗣️&nbsp;[Social](#social)&nbsp;`10` · 🎓&nbsp;[Reference & Education](#reference--education)&nbsp;`21` · 📖&nbsp;[Books](#books)&nbsp;`4` · 👩‍🎓&nbsp;[Courses and Videos](#courses-and-videos)&nbsp;`19` · 📈&nbsp;[Business Software](#business-software)&nbsp;`28` · 🏃🏻‍♀️&nbsp;[Health & Fitness Software](#health--fitness-software)&nbsp;`46` · 🎁&nbsp;[Bundles](#bundles)&nbsp;`9` · 🎶&nbsp;[Creative Content](#creative-content)&nbsp;`11` · 🤑&nbsp;[Finance](#finance)&nbsp;`25` · 🗺️&nbsp;[Navigation](#navigation)&nbsp;`5` · 🔎&nbsp;[SEO](#seo)&nbsp;`25` · 🏡&nbsp;[Home Automation](#home-automation)&nbsp;`3` · 🕹&nbsp;[Games](#games)&nbsp;`22`
+🛠&nbsp;[Development Software](#development-software)&nbsp;`115` · 🤖&nbsp;[AI Tools](#ai-tools)&nbsp;`91` · 🌈&nbsp;[Marketing Software](#marketing-software)&nbsp;`41` · 🎩&nbsp;[Security Software](#security-software)&nbsp;`35` · 🎛&nbsp;[Utility Software](#utility-software)&nbsp;`223` · 📌&nbsp;[Productivity Software](#productivity-software)&nbsp;`188` · 🎥&nbsp;[Video Software](#video-software)&nbsp;`66` · 🎨&nbsp;[Graphic Software](#graphic-software)&nbsp;`61` · 🏝️&nbsp;[Lifestyle](#lifestyle)&nbsp;`41` · 🗣️&nbsp;[Social](#social)&nbsp;`10` · 🎓&nbsp;[Reference & Education](#reference--education)&nbsp;`21` · 📖&nbsp;[Books](#books)&nbsp;`4` · 👩‍🎓&nbsp;[Courses and Videos](#courses-and-videos)&nbsp;`19` · 📈&nbsp;[Business Software](#business-software)&nbsp;`28` · 🏃🏻‍♀️&nbsp;[Health & Fitness Software](#health--fitness-software)&nbsp;`46` · 🎁&nbsp;[Bundles](#bundles)&nbsp;`9` · 🎶&nbsp;[Creative Content](#creative-content)&nbsp;`11` · 🤑&nbsp;[Finance](#finance)&nbsp;`25` · 🗺️&nbsp;[Navigation](#navigation)&nbsp;`5` · 🔎&nbsp;[SEO](#seo)&nbsp;`25` · 🏡&nbsp;[Home Automation](#home-automation)&nbsp;`3` · 🕹&nbsp;[Games](#games)&nbsp;`22`
 
 <a id="development-software"></a>
 
@@ -567,6 +567,9 @@ Black Friday is November 27, 2026 and Cyber Monday is November 30. Each offer ha
 | 💸 | **[Cameleon Skins For Safari](https://caddora.ie/go/gh-1128-bf-mrs/cameleon/)**<br>Safari extension that recolours any website with one of six skins, four dark and two light. Colour only, no data collected. macOS 13 or later. | <b>Free on the Mac App Store (regular price $2.99)</b><br>Mac App Store edition only. The download from caddora.ie stays $2.99. · Nov&nbsp;25&nbsp;–&nbsp;Dec&nbsp;6 |
 | 💰 | **[TabTab](https://tabtabapp.net/pricing/?utm_source=mariuslandwehr&utm_medium=referral&utm_campaign=bf2026)**<br>Jump to any Mac window or browser tab from one keyboard shortcut. Search by title, URL, or app name without cycling through windows. | <b>30% off: lifetime $62.99 (normally $89.99), annual $24.49 for the first year, monthly $3.49 for the first month.</b><br>`BF30` · Code applied automatically. Lifetime is a one-time payment. Annual renews at $34.99/year and monthly at $4.99/month. Listed by the maker. · Nov&nbsp;27&nbsp;–&nbsp;Dec&nbsp;4 |
 | 💸 | **[Lyricist](https://getlyricist.com/?ref=bfdeals)**<br>Time-synced lyrics for Spotify and Apple Music in a floating card or your MacBook's notch. Words light up as they're sung. | <b>50% off: ~~$9.99~~ $4.99 lifetime, applied automatically</b><br>One-time purchase, no subscription. 48-hour free trial. macOS 14+, Apple Silicon. · Nov&nbsp;28&nbsp;–&nbsp;Dec&nbsp;5 |
+| 💰 | **[Loadtide](https://macappkit.com/loadtide/)**<br>Fast download manager for Mac: up to 32 connections per file, resumes broken downloads and takes over browser downloads. Free for files; Pro adds Site Grabber, batch patterns and schedules. | <b>40% off Loadtide Pro: lifetime $8.99 instead of $14.99, or the first year $4.19 instead of $6.99</b><br>`BF2026` · Lifetime or yearly (first year only); enter the code at checkout; 7-day free Pro trial in the app · Nov&nbsp;29&nbsp;–&nbsp;Dec&nbsp;3 |
+| 💰 | **[Sweepvault](https://macappkit.com/sweepvault/)**<br>An honest Mac cleaner: removes only what is certainly safe and keeps a 30-day undo vault, no scare tactics. Cleaning is free; Pro adds file recovery and Time Machine search. | <b>40% off Sweepvault Pro: lifetime $17.99 instead of $29.99, or the first year $7.79 instead of $12.99</b><br>`BF2026` · Lifetime or yearly (first year only); enter the code at checkout; 7-day free Pro trial in the app · Nov&nbsp;29&nbsp;–&nbsp;Dec&nbsp;3 |
+| 💰 | **[Uptend](https://macappkit.com/uptend/)**<br>Finds and installs updates for Mac apps installed from anywhere, not just the App Store, and shows which of your apps are ready for macOS 28. Free to scan; Pro installs. | <b>40% off Uptend Pro: first year $5.99 instead of $9.99</b><br>`BF2026` · Pro yearly plan, discount applies to the first year; enter the code at checkout · Nov&nbsp;29&nbsp;–&nbsp;Dec&nbsp;3 |
 
 <p align="right"><a href="#categories">↑ Categories</a></p>
 
@@ -1307,7 +1310,7 @@ Black Friday is November 27, 2026 and Cyber Monday is November 30. Each offer ha
 
 <p align="right"><a href="#categories">↑ Categories</a></p>
 
-<!-- DEALS:END checksum:db0444309a3b -->
+<!-- DEALS:END checksum:974fbd664374 -->
 
 ## Add your deal
 
