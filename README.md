@@ -19,9 +19,9 @@ Black Friday is November 27, 2026 and Cyber Monday is November 30. Each offer ha
 
 ## Categories
 
-**1082 deals** in 22 categories. 💸 marks 50% off or more, 💰 less than 50%.
+**1084 deals** in 22 categories. 💸 marks 50% off or more, 💰 less than 50%.
 
-🛠&nbsp;[Development Software](#development-software)&nbsp;`113` · 🤖&nbsp;[AI Tools](#ai-tools)&nbsp;`91` · 🌈&nbsp;[Marketing Software](#marketing-software)&nbsp;`41` · 🎩&nbsp;[Security Software](#security-software)&nbsp;`35` · 🎛&nbsp;[Utility Software](#utility-software)&nbsp;`218` · 📌&nbsp;[Productivity Software](#productivity-software)&nbsp;`188` · 🎥&nbsp;[Video Software](#video-software)&nbsp;`66` · 🎨&nbsp;[Graphic Software](#graphic-software)&nbsp;`61` · 🏝️&nbsp;[Lifestyle](#lifestyle)&nbsp;`41` · 🗣️&nbsp;[Social](#social)&nbsp;`10` · 🎓&nbsp;[Reference & Education](#reference--education)&nbsp;`21` · 📖&nbsp;[Books](#books)&nbsp;`4` · 👩‍🎓&nbsp;[Courses and Videos](#courses-and-videos)&nbsp;`19` · 📈&nbsp;[Business Software](#business-software)&nbsp;`28` · 🏃🏻‍♀️&nbsp;[Health & Fitness Software](#health--fitness-software)&nbsp;`46` · 🎁&nbsp;[Bundles](#bundles)&nbsp;`9` · 🎶&nbsp;[Creative Content](#creative-content)&nbsp;`11` · 🤑&nbsp;[Finance](#finance)&nbsp;`25` · 🗺️&nbsp;[Navigation](#navigation)&nbsp;`5` · 🔎&nbsp;[SEO](#seo)&nbsp;`25` · 🏡&nbsp;[Home Automation](#home-automation)&nbsp;`3` · 🕹&nbsp;[Games](#games)&nbsp;`22`
+🛠&nbsp;[Development Software](#development-software)&nbsp;`114` · 🤖&nbsp;[AI Tools](#ai-tools)&nbsp;`91` · 🌈&nbsp;[Marketing Software](#marketing-software)&nbsp;`41` · 🎩&nbsp;[Security Software](#security-software)&nbsp;`35` · 🎛&nbsp;[Utility Software](#utility-software)&nbsp;`219` · 📌&nbsp;[Productivity Software](#productivity-software)&nbsp;`188` · 🎥&nbsp;[Video Software](#video-software)&nbsp;`66` · 🎨&nbsp;[Graphic Software](#graphic-software)&nbsp;`61` · 🏝️&nbsp;[Lifestyle](#lifestyle)&nbsp;`41` · 🗣️&nbsp;[Social](#social)&nbsp;`10` · 🎓&nbsp;[Reference & Education](#reference--education)&nbsp;`21` · 📖&nbsp;[Books](#books)&nbsp;`4` · 👩‍🎓&nbsp;[Courses and Videos](#courses-and-videos)&nbsp;`19` · 📈&nbsp;[Business Software](#business-software)&nbsp;`28` · 🏃🏻‍♀️&nbsp;[Health & Fitness Software](#health--fitness-software)&nbsp;`46` · 🎁&nbsp;[Bundles](#bundles)&nbsp;`9` · 🎶&nbsp;[Creative Content](#creative-content)&nbsp;`11` · 🤑&nbsp;[Finance](#finance)&nbsp;`25` · 🗺️&nbsp;[Navigation](#navigation)&nbsp;`5` · 🔎&nbsp;[SEO](#seo)&nbsp;`25` · 🏡&nbsp;[Home Automation](#home-automation)&nbsp;`3` · 🕹&nbsp;[Games](#games)&nbsp;`22`
 
 <a id="development-software"></a>
 
@@ -142,6 +142,7 @@ Black Friday is November 27, 2026 and Cyber Monday is November 30. Each offer ha
 | 💸 | **[Staxa](https://staxa.dev/#pricing)**<br>Hosting for SaaS with an isolated stack per customer: each tenant gets its own app, database, subdomain and SSL in a separate Kubernetes namespace, provisioned from a dashboard or one API call. Free plan with 2 tenants. | <b>50% off the first 3 months of Starter ($49 → $24.50/mo) or Growth ($199 → $99.50/mo)</b><br>`STAXABF50` · Monthly billing only, new subscriptions, first 100 customers. Enter the code at checkout. Regular price from month 4. Ends 11:59 PM ET. · Nov&nbsp;27&nbsp;–&nbsp;Nov&nbsp;30 |
 |  | **[Beam](https://www.beam.cloud/pricing)**<br>Serverless GPUs, sandboxes and VMs for AI apps and agents, billed by usage. | <b>2x credits, up to $100 free</b><br>every credit purchase is matched 1:1, up to $100 in free credits; auto-applied, no code; new and existing accounts; ends 11:59 PM ET · Nov&nbsp;27&nbsp;–&nbsp;Nov&nbsp;30 |
 | 💸 | **[MatchDNS](https://www.matchdns.com/promo/2026-blackfriday)**<br>Smart authoritative DNS platform with GeoIP & ISP routing, one-click DNSSEC, auto-renewed managed wildcard SSL, Attack Shield, 24/7 uptime and DNS hijack alerts, and OpenAPI. | <b>50% off recurring on Pro (~~$19.90~~ $9.95/yr) and Enterprise (~~$89.90~~ $44.95/yr)</b><br>`BF2026` · Recurring 50% discount on annual renewals while active; pre-filled at checkout on the promo page. Ends Dec 1, 2026 at 08:00 UTC. · Nov&nbsp;27&nbsp;–&nbsp;Dec&nbsp;1 |
+| 💰 | **[ShadcnDeck - Premium Landing Page Templates & Admin](https://www.shadcndeck.com/all-access-bundle)**<br>ShadcnDeck offers premium, production-ready shadcn/ui templates and dashboards built with React, Tailwind CSS, and TypeScript. Build faster, launch sooner, and save hours of development time. | <b>Get 40% OFF sitewide</b><br>`BLACKFRIDAY40` · Nov&nbsp;27&nbsp;–&nbsp;Dec&nbsp;4 |
 
 <p align="right"><a href="#categories">↑ Categories</a></p>
 
@@ -563,6 +564,7 @@ Black Friday is November 27, 2026 and Cyber Monday is November 30. Each offer ha
 | 💸 | **[Atzuno: Photo & Video Cleaner for Mac](https://www.atzuno.com/go/gh-1128-bf-mrs/mac-photo-cleaner/)**<br>Finds duplicate photos on your Mac, in folders, Photos, Lightroom Classic and Capture One, and deletes them safely. Clean your first 100 photos free. macOS 15 or later. | <b>50% off, pay once: $14.99 → $7.49</b><br>`BF50` · The Buy button on atzuno.com applies the code. Half price on the Mac App Store too, no code needed. · Nov&nbsp;25&nbsp;–&nbsp;Dec&nbsp;6 |
 | 💸 | **[Atzuno Safe Data Cleaner](https://www.atzuno.com/go/gh-1128-bf-mrs/safe-data-cleaner/)**<br>Mac cleaner that shows what is safe to delete. Every item is rated Safe, Review, Backup recommended or Protected, and nothing is deleted until you approve it. macOS 15 or later. | <b>50% off the one-time licence: $24.99 → $12.49</b><br>`BF50` · The Buy button on atzuno.com applies the code. Subscriptions are unchanged. · Nov&nbsp;25&nbsp;–&nbsp;Dec&nbsp;6 |
 | 💸 | **[Cameleon Skins For Safari](https://caddora.ie/go/gh-1128-bf-mrs/cameleon/)**<br>Safari extension that recolours any website with one of six skins, four dark and two light. Colour only, no data collected. macOS 13 or later. | <b>Free on the Mac App Store (regular price $2.99)</b><br>Mac App Store edition only. The download from caddora.ie stays $2.99. · Nov&nbsp;25&nbsp;–&nbsp;Dec&nbsp;6 |
+| 💰 | **[TabTab](https://tabtabapp.net/pricing/?utm_source=mariuslandwehr&utm_medium=referral&utm_campaign=bf2026)**<br>Jump to any Mac window or browser tab from one keyboard shortcut. Search by title, URL, or app name without cycling through windows. | <b>30% off: lifetime $62.99 (normally $89.99), annual $24.49 for the first year, monthly $3.49 for the first month.</b><br>`BF30` · Code applied automatically. Lifetime is a one-time payment. Annual renews at $34.99/year and monthly at $4.99/month. Listed by the maker. · Nov&nbsp;27&nbsp;–&nbsp;Dec&nbsp;4 |
 
 <p align="right"><a href="#categories">↑ Categories</a></p>
 
@@ -1303,7 +1305,7 @@ Black Friday is November 27, 2026 and Cyber Monday is November 30. Each offer ha
 
 <p align="right"><a href="#categories">↑ Categories</a></p>
 
-<!-- DEALS:END checksum:3ae338b95935 -->
+<!-- DEALS:END checksum:f6b45d54cf9d -->
 
 ## Add your deal
 
