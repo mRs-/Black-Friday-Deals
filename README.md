@@ -19,9 +19,9 @@ Black Friday is November 27, 2026 and Cyber Monday is November 30. Each offer ha
 
 ## Categories
 
-**1101 deals** in 22 categories. 💸 marks 50% off or more, 💰 less than 50%.
+**1104 deals** in 22 categories. 💸 marks 50% off or more, 💰 less than 50%.
 
-🛠&nbsp;[Development Software](#development-software)&nbsp;`115` · 🤖&nbsp;[AI Tools](#ai-tools)&nbsp;`93` · 🌈&nbsp;[Marketing Software](#marketing-software)&nbsp;`41` · 🎩&nbsp;[Security Software](#security-software)&nbsp;`35` · 🎛&nbsp;[Utility Software](#utility-software)&nbsp;`225` · 📌&nbsp;[Productivity Software](#productivity-software)&nbsp;`188` · 🎥&nbsp;[Video Software](#video-software)&nbsp;`66` · 🎨&nbsp;[Graphic Software](#graphic-software)&nbsp;`62` · 🏝️&nbsp;[Lifestyle](#lifestyle)&nbsp;`43` · 🗣️&nbsp;[Social](#social)&nbsp;`10` · 🎓&nbsp;[Reference & Education](#reference--education)&nbsp;`25` · 📖&nbsp;[Books](#books)&nbsp;`4` · 👩‍🎓&nbsp;[Courses and Videos](#courses-and-videos)&nbsp;`19` · 📈&nbsp;[Business Software](#business-software)&nbsp;`28` · 🏃🏻‍♀️&nbsp;[Health & Fitness Software](#health--fitness-software)&nbsp;`46` · 🎁&nbsp;[Bundles](#bundles)&nbsp;`9` · 🎶&nbsp;[Creative Content](#creative-content)&nbsp;`11` · 🤑&nbsp;[Finance](#finance)&nbsp;`25` · 🗺️&nbsp;[Navigation](#navigation)&nbsp;`5` · 🔎&nbsp;[SEO](#seo)&nbsp;`25` · 🏡&nbsp;[Home Automation](#home-automation)&nbsp;`3` · 🕹&nbsp;[Games](#games)&nbsp;`23`
+🛠&nbsp;[Development Software](#development-software)&nbsp;`116` · 🤖&nbsp;[AI Tools](#ai-tools)&nbsp;`93` · 🌈&nbsp;[Marketing Software](#marketing-software)&nbsp;`41` · 🎩&nbsp;[Security Software](#security-software)&nbsp;`35` · 🎛&nbsp;[Utility Software](#utility-software)&nbsp;`226` · 📌&nbsp;[Productivity Software](#productivity-software)&nbsp;`188` · 🎥&nbsp;[Video Software](#video-software)&nbsp;`66` · 🎨&nbsp;[Graphic Software](#graphic-software)&nbsp;`62` · 🏝️&nbsp;[Lifestyle](#lifestyle)&nbsp;`43` · 🗣️&nbsp;[Social](#social)&nbsp;`10` · 🎓&nbsp;[Reference & Education](#reference--education)&nbsp;`25` · 📖&nbsp;[Books](#books)&nbsp;`4` · 👩‍🎓&nbsp;[Courses and Videos](#courses-and-videos)&nbsp;`20` · 📈&nbsp;[Business Software](#business-software)&nbsp;`28` · 🏃🏻‍♀️&nbsp;[Health & Fitness Software](#health--fitness-software)&nbsp;`46` · 🎁&nbsp;[Bundles](#bundles)&nbsp;`9` · 🎶&nbsp;[Creative Content](#creative-content)&nbsp;`11` · 🤑&nbsp;[Finance](#finance)&nbsp;`25` · 🗺️&nbsp;[Navigation](#navigation)&nbsp;`5` · 🔎&nbsp;[SEO](#seo)&nbsp;`25` · 🏡&nbsp;[Home Automation](#home-automation)&nbsp;`3` · 🕹&nbsp;[Games](#games)&nbsp;`23`
 
 <a id="development-software"></a>
 
@@ -144,6 +144,7 @@ Black Friday is November 27, 2026 and Cyber Monday is November 30. Each offer ha
 | 💸 | **[MatchDNS](https://www.matchdns.com/promo/2026-blackfriday)**<br>Smart authoritative DNS platform with GeoIP & ISP routing, one-click DNSSEC, auto-renewed managed wildcard SSL, Attack Shield, 24/7 uptime and DNS hijack alerts, and OpenAPI. | <b>50% off recurring on Pro (~~$19.90~~ $9.95/yr) and Enterprise (~~$89.90~~ $44.95/yr)</b><br>`BF2026` · Recurring 50% discount on annual renewals while active; pre-filled at checkout on the promo page. Ends Dec 1, 2026 at 08:00 UTC. · Nov&nbsp;27&nbsp;–&nbsp;Dec&nbsp;1 |
 | 💰 | **[ShadcnDeck - Premium Landing Page Templates & Admin](https://www.shadcndeck.com/all-access-bundle)**<br>ShadcnDeck offers premium, production-ready shadcn/ui templates and dashboards built with React, Tailwind CSS, and TypeScript. Build faster, launch sooner, and save hours of development time. | <b>Get 40% OFF sitewide</b><br>`BLACKFRIDAY40` · Nov&nbsp;27&nbsp;–&nbsp;Dec&nbsp;4 |
 | 💰 | **[ProWebLook](https://proweblook.com/black-friday)**<br>Developer verification & data API suite: WhatsApp Number Checker, Phone Validator, Email Verifier, Caller ID, 62-DNSBL Blacklist Checker, Edge IP Geolocation, Social Scrapers, and Remote MCP Server (19 tools). One-time credits never expire. | <b>30% off all never-expiring credit packs & recurring plans (up to 44% off Annual)</b><br>`BFCM2026` · All one-time credit packs, monthly, and annual API plans · Nov&nbsp;29&nbsp;–&nbsp;Dec&nbsp;16 |
+| 💰 | **[Context.dev](https://www.context.dev/pricing)**<br>Web search, scraping and crawling APIs for AI agents and applications. | <b>30% off new purchases of paid plans for one year</b><br>Automatically applied; no code needed. Developer $20 to $14/month for the promotional year. · Nov&nbsp;27&nbsp;–&nbsp;Dec&nbsp;1 |
 
 <p align="right"><a href="#categories">↑ Categories</a></p>
 
@@ -574,6 +575,7 @@ Black Friday is November 27, 2026 and Cyber Monday is November 30. Each offer ha
 | 💰 | **[Uptend](https://macappkit.com/uptend/)**<br>Finds and installs updates for Mac apps installed from anywhere, not just the App Store, and shows which of your apps are ready for macOS 28. Free to scan; Pro installs. | <b>40% off Uptend Pro: first year $5.99 instead of $9.99</b><br>`BF2026` · Pro yearly plan, discount applies to the first year; enter the code at checkout · Nov&nbsp;29&nbsp;–&nbsp;Dec&nbsp;3 |
 | 💸 | **[MicroNotch](https://micronotch.app)**<br>Everyday Mac tools, on-device dictation and coding agent status, in your notch. | <b>50% off a licence for 2 Macs</b><br>`BF50` · Nov&nbsp;29&nbsp;–&nbsp;Dec&nbsp;7 |
 | 💰 | **[CineNotch](https://cinenotch.cam/?ref=mrs-bf)**<br>Docks Picture in Picture into your MacBook’s notch so the video isn’t over your work. Glance at the camera and it slides out; look back and it hides. Native macOS app. | <b>30% off the one-time license, $14.99 → $10.49</b><br>`BLACKFRIDAY30` · One-time license. A 72-hour free trial starts on first launch, no card required. Sale ends 2026-11-30 23:59 Europe/Bucharest. Submitted by the maker. · Nov&nbsp;29&nbsp;–&nbsp;Nov&nbsp;30 |
+| 💰 | **[Copyfern](https://codethere.gumroad.com/l/Copyfern/CPFBF2026)**<br>Native Mac clipboard manager that restarts capture if it stalls, with OCR search and secret detection. | <b>35% off the lifetime licence ($19.99 → $12.99)</b><br>`CPFBF2026` · macOS 14+. One-time lifetime licence, 2 Macs, 7-day trial, 14-day refund. · until&nbsp;Dec&nbsp;4 |
 
 <p align="right"><a href="#categories">↑ Categories</a></p>
 
@@ -1063,6 +1065,7 @@ Black Friday is November 27, 2026 and Cyber Monday is November 30. Each offer ha
 | 💰 | **[Android App Hacking Mastery](https://training.byteblind.com/products/courses/android-app-hacking)**<br>Android app pentesting course for pentesters and bug bounty hunters: 55 lessons, vulnerable APKs and lifetime access. | <b>40% off ($149 → $89.40)</b><br>`BYTENOV40` · 7-day refund guarantee. Ends Nov 30. · until&nbsp;Nov&nbsp;30 |
 |  | **[Build Your Own Coding Agent written course](https://leanpub.com/c/leanpub/build-your-own-coding-agent/c/BFCM2026)**<br>Work through the Python agent build with practice questions and quizzes. | <b>US$79 for the written course</b><br>`BFCM2026` · Use the linked coupon page. Ends December 3, 2026 at 9:59 p.m. Pacific time (December 4 at 04:59 UTC). · until&nbsp;Dec&nbsp;3 |
 | 💰 | **[SecDim](https://secdim.com/pricing)**<br>Secure coding wargames: find, exploit and fix real-world vulnerabilities in hands-on labs, and learn to verify AI-generated code. | <b>35% off the Professional plan, 25% off the Team plan</b><br>`APPSECONABUDGET2026` · Professional ~~$239.88~~ $155.92/yr. Team plan (5-24 users): code `APPSECTEAM2026`, ~~$348~~ $261 per user/yr. · Nov&nbsp;20&nbsp;–&nbsp;Dec&nbsp;5 |
+| 💰 | **[The Cyber Instructor](https://learn.thecyberinstructor.com/)**<br>Cybersecurity training: a 6-week live AI for Cybersecurity bootcamp (AI red teaming, securing LLM apps, agents, governance) and the self-paced TCI Pro subscription. | <b>30% off everything, including the AI for Cybersecurity bootcamp ($2,099 → $1,469)</b><br>`BF30` · Sitewide, including TCI Pro and 1:1 career sessions; ends Nov 30, 11:59 PM PT. Bootcamp price holds through Dec 4. · Nov&nbsp;23&nbsp;–&nbsp;Nov&nbsp;30 |
 
 <p align="right"><a href="#categories">↑ Categories</a></p>
 
@@ -1322,7 +1325,7 @@ Black Friday is November 27, 2026 and Cyber Monday is November 30. Each offer ha
 
 <p align="right"><a href="#categories">↑ Categories</a></p>
 
-<!-- DEALS:END checksum:8acd2c1de44f -->
+<!-- DEALS:END checksum:471c07ba1e5d -->
 
 ## Add your deal
 
