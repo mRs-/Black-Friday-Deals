@@ -19,9 +19,9 @@ Black Friday is November 27, 2026 and Cyber Monday is November 30. Each offer ha
 
 ## Categories
 
-**1104 deals** in 22 categories. 💸 marks 50% off or more, 💰 less than 50%.
+**1105 deals** in 22 categories. 💸 marks 50% off or more, 💰 less than 50%.
 
-🛠&nbsp;[Development Software](#development-software)&nbsp;`116` · 🤖&nbsp;[AI Tools](#ai-tools)&nbsp;`93` · 🌈&nbsp;[Marketing Software](#marketing-software)&nbsp;`41` · 🎩&nbsp;[Security Software](#security-software)&nbsp;`35` · 🎛&nbsp;[Utility Software](#utility-software)&nbsp;`226` · 📌&nbsp;[Productivity Software](#productivity-software)&nbsp;`188` · 🎥&nbsp;[Video Software](#video-software)&nbsp;`66` · 🎨&nbsp;[Graphic Software](#graphic-software)&nbsp;`62` · 🏝️&nbsp;[Lifestyle](#lifestyle)&nbsp;`43` · 🗣️&nbsp;[Social](#social)&nbsp;`10` · 🎓&nbsp;[Reference & Education](#reference--education)&nbsp;`25` · 📖&nbsp;[Books](#books)&nbsp;`4` · 👩‍🎓&nbsp;[Courses and Videos](#courses-and-videos)&nbsp;`20` · 📈&nbsp;[Business Software](#business-software)&nbsp;`28` · 🏃🏻‍♀️&nbsp;[Health & Fitness Software](#health--fitness-software)&nbsp;`46` · 🎁&nbsp;[Bundles](#bundles)&nbsp;`9` · 🎶&nbsp;[Creative Content](#creative-content)&nbsp;`11` · 🤑&nbsp;[Finance](#finance)&nbsp;`25` · 🗺️&nbsp;[Navigation](#navigation)&nbsp;`5` · 🔎&nbsp;[SEO](#seo)&nbsp;`25` · 🏡&nbsp;[Home Automation](#home-automation)&nbsp;`3` · 🕹&nbsp;[Games](#games)&nbsp;`23`
+🛠&nbsp;[Development Software](#development-software)&nbsp;`116` · 🤖&nbsp;[AI Tools](#ai-tools)&nbsp;`93` · 🌈&nbsp;[Marketing Software](#marketing-software)&nbsp;`41` · 🎩&nbsp;[Security Software](#security-software)&nbsp;`35` · 🎛&nbsp;[Utility Software](#utility-software)&nbsp;`227` · 📌&nbsp;[Productivity Software](#productivity-software)&nbsp;`188` · 🎥&nbsp;[Video Software](#video-software)&nbsp;`66` · 🎨&nbsp;[Graphic Software](#graphic-software)&nbsp;`62` · 🏝️&nbsp;[Lifestyle](#lifestyle)&nbsp;`43` · 🗣️&nbsp;[Social](#social)&nbsp;`10` · 🎓&nbsp;[Reference & Education](#reference--education)&nbsp;`25` · 📖&nbsp;[Books](#books)&nbsp;`4` · 👩‍🎓&nbsp;[Courses and Videos](#courses-and-videos)&nbsp;`20` · 📈&nbsp;[Business Software](#business-software)&nbsp;`28` · 🏃🏻‍♀️&nbsp;[Health & Fitness Software](#health--fitness-software)&nbsp;`46` · 🎁&nbsp;[Bundles](#bundles)&nbsp;`9` · 🎶&nbsp;[Creative Content](#creative-content)&nbsp;`11` · 🤑&nbsp;[Finance](#finance)&nbsp;`25` · 🗺️&nbsp;[Navigation](#navigation)&nbsp;`5` · 🔎&nbsp;[SEO](#seo)&nbsp;`25` · 🏡&nbsp;[Home Automation](#home-automation)&nbsp;`3` · 🕹&nbsp;[Games](#games)&nbsp;`23`
 
 <a id="development-software"></a>
 
@@ -576,6 +576,7 @@ Black Friday is November 27, 2026 and Cyber Monday is November 30. Each offer ha
 | 💸 | **[MicroNotch](https://micronotch.app)**<br>Everyday Mac tools, on-device dictation and coding agent status, in your notch. | <b>50% off a licence for 2 Macs</b><br>`BF50` · Nov&nbsp;29&nbsp;–&nbsp;Dec&nbsp;7 |
 | 💰 | **[CineNotch](https://cinenotch.cam/?ref=mrs-bf)**<br>Docks Picture in Picture into your MacBook’s notch so the video isn’t over your work. Glance at the camera and it slides out; look back and it hides. Native macOS app. | <b>30% off the one-time license, $14.99 → $10.49</b><br>`BLACKFRIDAY30` · One-time license. A 72-hour free trial starts on first launch, no card required. Sale ends 2026-11-30 23:59 Europe/Bucharest. Submitted by the maker. · Nov&nbsp;29&nbsp;–&nbsp;Nov&nbsp;30 |
 | 💰 | **[Copyfern](https://codethere.gumroad.com/l/Copyfern/CPFBF2026)**<br>Native Mac clipboard manager that restarts capture if it stalls, with OCR search and secret detection. | <b>35% off the lifetime licence ($19.99 → $12.99)</b><br>`CPFBF2026` · macOS 14+. One-time lifetime licence, 2 Macs, 7-day trial, 14-day refund. · until&nbsp;Dec&nbsp;4 |
+| 💰 | **[Folder Preview Pro](https://anybox.ltd/folder-preview-pro)**<br>Press the Space bar to see what’s inside, then double-click to open files, just like in Finder. | <b>30% off ($9.99 → 6.99)</b><br>`BFF2026` · Nov&nbsp;27&nbsp;–&nbsp;Dec&nbsp;4 |
 
 <p align="right"><a href="#categories">↑ Categories</a></p>
 
@@ -1325,7 +1326,7 @@ Black Friday is November 27, 2026 and Cyber Monday is November 30. Each offer ha
 
 <p align="right"><a href="#categories">↑ Categories</a></p>
 
-<!-- DEALS:END checksum:471c07ba1e5d -->
+<!-- DEALS:END checksum:518de53f23a7 -->
 
 ## Add your deal
 
