@@ -19,9 +19,9 @@ Black Friday is November 27, 2026 and Cyber Monday is November 30. Each offer ha
 
 ## Categories
 
-**1105 deals** in 22 categories. 💸 marks 50% off or more, 💰 less than 50%.
+**1108 deals** in 22 categories. 💸 marks 50% off or more, 💰 less than 50%.
 
-🛠&nbsp;[Development Software](#development-software)&nbsp;`116` · 🤖&nbsp;[AI Tools](#ai-tools)&nbsp;`93` · 🌈&nbsp;[Marketing Software](#marketing-software)&nbsp;`41` · 🎩&nbsp;[Security Software](#security-software)&nbsp;`35` · 🎛&nbsp;[Utility Software](#utility-software)&nbsp;`227` · 📌&nbsp;[Productivity Software](#productivity-software)&nbsp;`188` · 🎥&nbsp;[Video Software](#video-software)&nbsp;`66` · 🎨&nbsp;[Graphic Software](#graphic-software)&nbsp;`62` · 🏝️&nbsp;[Lifestyle](#lifestyle)&nbsp;`43` · 🗣️&nbsp;[Social](#social)&nbsp;`10` · 🎓&nbsp;[Reference & Education](#reference--education)&nbsp;`25` · 📖&nbsp;[Books](#books)&nbsp;`4` · 👩‍🎓&nbsp;[Courses and Videos](#courses-and-videos)&nbsp;`20` · 📈&nbsp;[Business Software](#business-software)&nbsp;`28` · 🏃🏻‍♀️&nbsp;[Health & Fitness Software](#health--fitness-software)&nbsp;`46` · 🎁&nbsp;[Bundles](#bundles)&nbsp;`9` · 🎶&nbsp;[Creative Content](#creative-content)&nbsp;`11` · 🤑&nbsp;[Finance](#finance)&nbsp;`25` · 🗺️&nbsp;[Navigation](#navigation)&nbsp;`5` · 🔎&nbsp;[SEO](#seo)&nbsp;`25` · 🏡&nbsp;[Home Automation](#home-automation)&nbsp;`3` · 🕹&nbsp;[Games](#games)&nbsp;`23`
+🛠&nbsp;[Development Software](#development-software)&nbsp;`117` · 🤖&nbsp;[AI Tools](#ai-tools)&nbsp;`94` · 🌈&nbsp;[Marketing Software](#marketing-software)&nbsp;`41` · 🎩&nbsp;[Security Software](#security-software)&nbsp;`35` · 🎛&nbsp;[Utility Software](#utility-software)&nbsp;`227` · 📌&nbsp;[Productivity Software](#productivity-software)&nbsp;`189` · 🎥&nbsp;[Video Software](#video-software)&nbsp;`66` · 🎨&nbsp;[Graphic Software](#graphic-software)&nbsp;`62` · 🏝️&nbsp;[Lifestyle](#lifestyle)&nbsp;`43` · 🗣️&nbsp;[Social](#social)&nbsp;`10` · 🎓&nbsp;[Reference & Education](#reference--education)&nbsp;`25` · 📖&nbsp;[Books](#books)&nbsp;`4` · 👩‍🎓&nbsp;[Courses and Videos](#courses-and-videos)&nbsp;`20` · 📈&nbsp;[Business Software](#business-software)&nbsp;`28` · 🏃🏻‍♀️&nbsp;[Health & Fitness Software](#health--fitness-software)&nbsp;`46` · 🎁&nbsp;[Bundles](#bundles)&nbsp;`9` · 🎶&nbsp;[Creative Content](#creative-content)&nbsp;`11` · 🤑&nbsp;[Finance](#finance)&nbsp;`25` · 🗺️&nbsp;[Navigation](#navigation)&nbsp;`5` · 🔎&nbsp;[SEO](#seo)&nbsp;`25` · 🏡&nbsp;[Home Automation](#home-automation)&nbsp;`3` · 🕹&nbsp;[Games](#games)&nbsp;`23`
 
 <a id="development-software"></a>
 
@@ -145,6 +145,7 @@ Black Friday is November 27, 2026 and Cyber Monday is November 30. Each offer ha
 | 💰 | **[ShadcnDeck - Premium Landing Page Templates & Admin](https://www.shadcndeck.com/all-access-bundle)**<br>ShadcnDeck offers premium, production-ready shadcn/ui templates and dashboards built with React, Tailwind CSS, and TypeScript. Build faster, launch sooner, and save hours of development time. | <b>Get 40% OFF sitewide</b><br>`BLACKFRIDAY40` · Nov&nbsp;27&nbsp;–&nbsp;Dec&nbsp;4 |
 | 💰 | **[ProWebLook](https://proweblook.com/black-friday)**<br>Developer verification & data API suite: WhatsApp Number Checker, Phone Validator, Email Verifier, Caller ID, 62-DNSBL Blacklist Checker, Edge IP Geolocation, Social Scrapers, and Remote MCP Server (19 tools). One-time credits never expire. | <b>30% off all never-expiring credit packs & recurring plans (up to 44% off Annual)</b><br>`BFCM2026` · All one-time credit packs, monthly, and annual API plans · Nov&nbsp;29&nbsp;–&nbsp;Dec&nbsp;16 |
 | 💰 | **[Context.dev](https://www.context.dev/pricing)**<br>Web search, scraping and crawling APIs for AI agents and applications. | <b>30% off new purchases of paid plans for one year</b><br>Automatically applied; no code needed. Developer $20 to $14/month for the promotional year. · Nov&nbsp;27&nbsp;–&nbsp;Dec&nbsp;1 |
+| 💰 | **[DropsTab API](https://dropstab.com/products/commercial-api)**<br>Crypto market data API with token unlocks, vesting schedules, fundraising rounds and investor portfolios on top of prices. | <b>40% off yearly plans vs monthly billing (Basic $228 → $137/year, Advanced $708 → $425/year)</b><br>Yearly plans, applied automatically at checkout, no code needed · Nov&nbsp;30&nbsp;–&nbsp;Dec&nbsp;7 |
 
 <p align="right"><a href="#categories">↑ Categories</a></p>
 
@@ -247,6 +248,7 @@ Black Friday is November 27, 2026 and Cyber Monday is November 30. Each offer ha
 | 💰 | **[VoiceLeap](https://voiceleap.ai)**<br>Mac app for near real-time voice-to-voice translation. Hear a call, video or show spoken back in your language a moment later, with live subtitles if you want them. | <b>25% off Standard annual ($29 to $21.75/year) and Standard Lifetime ($49 to $36.75 once)</b><br>`HOLIDAY_26` · Both plans. 7-day free trial, no card. Apple Silicon, macOS 26.2+. Enter the code at checkout. · Nov&nbsp;28&nbsp;–&nbsp;Jan&nbsp;3,&nbsp;2027 |
 |  | **[LumozAI](https://lumozai.com/pricing)**<br>Unified pay-as-you-go AI API, MCP server, and Web Studio for 78+ image, video, audio, vision, and language models on one balance with no monthly subscription. | <b>Up to +40% bonus credits on top-ups (+15% on $10+, +25% on $25+, +35% on $50+, +40% on $100+)</b><br>Bonus credits are applied automatically, no code needed. Max $100 bonus per account; credits valid for 1 year from reload. · Nov&nbsp;27&nbsp;–&nbsp;Dec&nbsp;3 |
 | 💸 | **[Off Grid AI Pro](https://getoffgridai.co/pro/)**<br>Private AI that runs on your own computer and phone: bot-free meeting notes, dictation into any app, writing assistant, screen memory, clipboard history, password vault, local AI chat and images. | <b>Lifetime license ~~$119~~ $39.99</b><br>Automatically applied at checkout, no code needed; also $7.99/month; one key covers up to 5 devices on macOS, Windows, Linux, Android and iOS; Black Friday week, can end at any time |
+| 💸 | **[Molyin](https://molyin.com/black-friday?utm_source=github_bfcm)**<br>All-in-one AI studio for video (Seedance 2.5, Kling 4.0, Veo 3.1), images (GPT Image 2.6, Seedream 5.5), and music (Suno 6) under one credit pool. | <b>Extra 20% off annual plans (up to 60% off monthly) & never-expire credit packs</b><br>automatically applied at checkout; annual from $7.99/mo, Plus Pack $79.20 (was $99) · Dec&nbsp;1&nbsp;–&nbsp;Dec&nbsp;8 |
 
 <p align="right"><a href="#categories">↑ Categories</a></p>
 
@@ -774,6 +776,7 @@ Black Friday is November 27, 2026 and Cyber Monday is November 30. Each offer ha
 | 💸 | **[Timeline: Location History](https://timeline.place/pricing)**<br>Automatic iPhone visit history with on-device photo import. Pro connects your places to Claude, ChatGPT, Obsidian, the web and arrival webhooks. | <b>50% off the first year of Pro Yearly ($29.99 → $14.99)</b><br>`BF2026` · New and lapsed subscribers; renews at $29.99/yr (local prices vary). [Redeem on iPhone](https://apps.apple.com/redeem?ctx=offercodes&id=6821672830&code=BF2026) · Nov&nbsp;28&nbsp;–&nbsp;Nov&nbsp;30 |
 | 💰 | **[DoubleMemory](https://doublememory.com)**<br>Bookmark, read-later and notes app for iPhone, iPad and Mac: save links, notes and images, find them with tags and search, synced through iCloud. | <b>40% off: Lifetime $79.99 → $47.99, first year of Yearly $29.99 → $17.99</b><br>App Store offer codes: `DM40LIFE` for Lifetime, `DM40` for Yearly (new and lapsed subscribers, renews at $29.99). US prices; other countries see the local equivalent. · Nov&nbsp;28&nbsp;–&nbsp;Dec&nbsp;7 |
 | 💰 | **[Coffee](https://coffeetext.app)**<br>Native Markdown notes app for Mac, iPhone and iPad. Plain .md files in your own folder; sums, currencies and time zones answered beside the line; meeting notes with no bot joining the call. | <b>30% off your first payment: first month, first year, or the two-year licence</b><br>Taken off automatically at checkout, no code needed. 14-day free trial, no card. Ends Dec 8, 2026, 23:59 UTC. · Nov&nbsp;24&nbsp;–&nbsp;Dec&nbsp;8 |
+| 💰 | **[Lumina](https://hectorgoan.com/lumina)**<br>A Control Center–style menu bar panel for macOS 26 with system stats, window snapping, disk space, batteries, cleanup, calendar and 15 more utilities. | <b>25% off the one-time licence (~~$14.99~~ → **$11.24**)</b><br>`LAUNCH25` · One-time purchase, no subscription. 14-day free trial. · Nov&nbsp;30&nbsp;–&nbsp;Dec&nbsp;4 |
 
 <p align="right"><a href="#categories">↑ Categories</a></p>
 
@@ -1326,7 +1329,7 @@ Black Friday is November 27, 2026 and Cyber Monday is November 30. Each offer ha
 
 <p align="right"><a href="#categories">↑ Categories</a></p>
 
-<!-- DEALS:END checksum:518de53f23a7 -->
+<!-- DEALS:END checksum:e3958b61fbe9 -->
 
 ## Add your deal
 
