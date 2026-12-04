@@ -1,9 +1,9 @@
 name: "12happy"
-url: "https://www.12hpy.com/deals/black-friday?utm_source=mrs-bfdeals&utm_medium=deal-list&utm_campaign=black-friday-2026"
-description: "Uptime monitoring for websites, APIs and cron jobs: checks every 30 seconds from up to three locations, alerts by SMS, Slack, Telegram or webhook, and status pages on your own domain."
-discount: "3 months of Pro free, no card needed, first 100 accounts"
-percent: 100
-code: "BLACKFRIDAY"
-terms: "new accounts and existing Free accounts; enter the code at sign-up or in Billing; no card"
-starts: "2026-11-22"
-ends: "2026-12-01"
+url: "https://www.12hpy.com/pricing?utm_source=mrs-bfdeals&utm_medium=deal-list&utm_campaign=december-2026&utm_content=happy40#happy40"
+description: "Uptime monitoring and status pages for websites, APIs and cron jobs."
+discount: "40% off the first year of Pro (yearly), code HAPPY40"
+percent: 40
+code: "HAPPY40"
+terms: "Pro billed yearly only (not monthly, not Agency): $144 → $86.40 for the first year, then $144 a year. Start the 14-day Pro trial, choose yearly, enter the code at checkout. Ends 23:59 UTC."
+starts: "2026-12-04"
+ends: "2026-12-31"
